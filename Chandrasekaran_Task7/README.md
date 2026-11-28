@@ -87,11 +87,7 @@ for misconfigurations, dangerous files and outdated components.
 ![Saved output](screenshots/02_nikto_saved_output.png)
 ![Exposed README.md](screenshots/03_readme_exposure.png)
 
-## 10. Demo Video
-
-(Paste your video link here.)
-
-## 11. Ethics Note
+## 10. Ethics Note
 
 I scanned only DVWA running on my own virtual machine. No external or
 third-party system was scanned.
