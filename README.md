@@ -1,56 +1,55 @@
-# OIBSIP
-Oasis Infobyte Internship - Security Analyst Track
+# OIBSIP: Oasis Infobyte Internship Projects
 
-# Task 7: Vulnerability Scanning with Nikto
+**Intern:** Chandrasekaran N
+**Program:** AICTE Oasis Infobyte Internship Program (OIBSIP)
+**Track:** Security Analyst (Cyber Security)
+**Duration:** 5 December 2026 to 15 January 2027
 
-**Name:** Chandrasekaran
-**Track:** Security Analyst | AICTE Oasis Infobyte Internship
+## About
 
-## 1. Objective
-(Describe what this task asks you to do, in one or two sentences.)
+This repository holds my work for the Security Analyst track of the Oasis
+Infobyte internship. Each task has its own folder with a README, evidence
+(screenshots, scan results, capture files) and a link to a demo video.
 
-## 2. Environment
-- OS: Kali Linux (VMware)
-- Tool: Nikto 2.6.0
-- Target: DVWA running locally at http://127.0.0.1:42001 (security level: Low)
+## Tasks
 
-## 3. Installation and Setup
-(Steps you followed: Kali setup, installing DVWA, starting it, checking Nikto.)
-
-## 4. Scans Performed
-| Scan | Command | Purpose |
-|---|---|---|
-| Basic | `nikto -h http://127.0.0.1:42001` | ... |
-| Saved output | `nikto -h http://127.0.0.1:42001 -o nikto_scan_results.txt -Format txt` | ... |
-| Deep | `nikto -h http://127.0.0.1:42001 -C all -o nikto_scan_deep.txt -Format txt` | ... |
-| SSL scan | Not applicable | (Explain why.) |
-
-## 5. Findings
-| # | Finding | Why it is a risk | How to fix | Severity |
+| Task | Title | Type | Status | Folder |
 |---|---|---|---|---|
-| 1 | | | | |
+| 5 | Research Report: Social Engineering Attacks | Report | Planned | `Chandrasekaran_Task5` |
+| 7 | Vulnerability Scanning with Nikto | Practical | Completed | [`Chandrasekaran_Task7`](Chandrasekaran_Task7) |
+| 8 | Capture Network Traffic with Wireshark | Practical | In progress | [`Chandrasekaran_Task8`](Chandrasekaran_Task8) |
+| 9 | Exploit a SQL Injection Vulnerability (Advanced) | Practical | Planned | `Chandrasekaran_Task9` |
+| 10 | Full Network Security Assessment Report | Practical and report | Planned | `Chandrasekaran_Task10` |
 
-## 6. What Nikto Does, and Why It Is "Noisy"
-(Use your scan numbers: requests made versus items reported.)
+## Lab Environment
 
-## 7. Nikto vs Nmap
-(Explain the difference in your own words.)
+- Kali Linux running in VMware (NAT network)
+- Tools: Nikto, Wireshark, Nmap, Burp Suite, sqlmap
+- Target: DVWA (Damn Vulnerable Web Application) running locally on the VM
 
-## 8. Limitations
-(Unauthenticated scan, update check failed with 403, DVWA's real flaws not detected.)
+## Repository Structure
 
-## 9. Screenshots
-![Basic scan](screenshots/01_nikto_basic_scan.png)
-![Saved output](screenshots/02_nikto_saved_output.png)
-![README exposure](screenshots/03_readme_exposure.png)
+```
+OIBSIP/
+├── README.md
+├── Chandrasekaran_Task5/
+├── Chandrasekaran_Task7/
+├── Chandrasekaran_Task8/
+├── Chandrasekaran_Task9/
+└── Chandrasekaran_Task10/
+```
 
-## 10. Demo Video
-(Paste your video link here.)
+Each task folder contains a README with the objective, method, findings,
+screenshots and a demo video link.
 
-## 11. Ethics Note
-(State that you scanned only your own local VM.)
+## Ethics Statement
 
-## 12. References
-- Nikto GitHub repository
-- OWASP Top 10
-- MDN Web Docs (security headers)
+All scanning, capturing and exploitation in this repository was performed
+only on my own virtual machines and on deliberately vulnerable software
+(DVWA) running locally. No external, production or third-party systems were
+tested.
+
+## Connect
+
+- GitHub: [chandru806](https://github.com/chandru806)
+- LinkedIn: [Chandrasekaran N](https://www.linkedin.com/in/chandrasekaran-n)
